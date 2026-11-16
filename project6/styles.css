@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f5f5;
+    color: #222;
+    font-family: Inter, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 24px;
+    background: #222;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background: #eee;
+    color: #222;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+main h2 {
+    text-align: center;
+}
+
+.artist {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.artist figure {
+    flex: 0 0 150px;
+    margin: 0;
+}
+
+.artist img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.artist figcaption {
+    margin-top: 6px;
+    font-size: 0.8rem;
+}
+
+.artist-info {
+    flex: 1;
+}
+
+.artist h3,
+.artist-music p {
+    margin-top: 0;
+}
+
+.artist-music {
+    flex: 0 0 175px;
+    padding: 12px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+}
+
+.artist a {
+    color: #222;
+}
+
+/* Stack the navigation and artist sections on narrow screens. */
+@media (max-width: 720px) {
+    header,
+    nav ul,
+    .artist {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header,
+    main {
+        padding: 12px 16px;
+    }
+
+    nav ul {
+        gap: 4px;
+    }
+
+    .artist figure,
+    .artist-info,
+    .artist-music {
+        flex: auto;
+    }
+
+    .artist figure {
+        width: 150px;
+        max-width: 100%;
+    }
+}

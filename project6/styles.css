@@ -51,6 +51,23 @@ main {
     padding: 20px;
 }
 
+h1, h2, h3 {
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+main img, main iframe {
+    max-width: 100%;
+}
+
+main img {
+    height: auto;
+}
+
+main iframe {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
 main h2 {
     text-align: center;
 }
